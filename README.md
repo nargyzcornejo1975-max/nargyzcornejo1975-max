@@ -21,12 +21,21 @@ Aplicación web para planear proyectos de campo: qué equipos intervenir, quién
 - Agenda de visitas con mapa y vista para el teléfono.
 - Cada organización ve solo sus datos, con permisos por rol.
 
+### [Antela: plataforma de inteligencia de negocios](https://github.com/nargyzcornejo1975-max/plataforma-inteligencia-negocios)
+
+Aplicación web que pronostica ventas y demanda para empresas con varias sucursales, con datos sintéticos. Compara siete algoritmos y usa el que mejor funciona en validación.
+
+- Pronóstico de 1 a 90 días y probabilidad de alcanzar la meta por sucursal.
+- Productos por agotarse y compra sugerida.
+- Reportes en PDF y Excel, con alertas de lo que requiere atención.
+
 ## Herramientas
 
 | Área | Herramientas |
 |---|---|
-| Visualización | Power BI, React |
+| Visualización | Power BI, React, Next.js |
 | Modelado y cálculo | DAX, Power Query, modelo dimensional |
 | Datos | Excel, PostgreSQL, SQL |
+| Pronóstico | Python, scikit-learn, LightGBM |
 | Aplicaciones web | TypeScript, Python (FastAPI) |
 | Control de versiones | Git, GitHub, proyectos de Power BI (`.pbip`) |
