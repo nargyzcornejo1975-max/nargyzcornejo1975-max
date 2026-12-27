@@ -29,6 +29,14 @@ Aplicación web que pronostica ventas y demanda para empresas con varias sucursa
 - Productos por agotarse y compra sugerida.
 - Reportes en PDF y Excel, con alertas de lo que requiere atención.
 
+### [IIOS: optimización inteligente de inventarios](https://github.com/nargyzcornejo1975-max/sistema-optimizacion-inventarios)
+
+Aplicación web que convierte ventas y movimientos en decisiones de inventario: qué comprar, cuánto, qué transferir y qué sacar. Usa datos sintéticos de una cadena ficticia con 5 sucursales y 220 productos.
+
+- Pronóstico de demanda a 90 días, comparado con cuatro modelos de referencia.
+- Propuestas con su motivo, su riesgo y su efecto en dinero; nada se ejecuta sin aprobación.
+- Simulación del resultado antes de aplicar los cambios.
+
 ## Herramientas
 
 | Área | Herramientas |
@@ -36,6 +44,6 @@ Aplicación web que pronostica ventas y demanda para empresas con varias sucursa
 | Visualización | Power BI, React, Next.js |
 | Modelado y cálculo | DAX, Power Query, modelo dimensional |
 | Datos | Excel, PostgreSQL, SQL |
-| Pronóstico | Python, scikit-learn, LightGBM |
+| Pronóstico y optimización | Python, scikit-learn, LightGBM, XGBoost, SciPy |
 | Aplicaciones web | TypeScript, Python (FastAPI) |
 | Control de versiones | Git, GitHub, proyectos de Power BI (`.pbip`) |
