@@ -36,6 +36,7 @@ Aplicación web que convierte ventas y movimientos en decisiones de inventario: 
 - Pronóstico de demanda a 90 días, comparado con cuatro modelos de referencia.
 - Propuestas con su motivo, su riesgo y su efecto en dinero; nada se ejecuta sin aprobación.
 - Simulación del resultado antes de aplicar los cambios.
+- **[Probar la demostración](https://nargyzcornejo1975-max.github.io/sistema-optimizacion-inventarios/)** o **[ver el video](https://nargyzcornejo1975-max.github.io/sistema-optimizacion-inventarios/video/)**.
 
 ## Herramientas
 
