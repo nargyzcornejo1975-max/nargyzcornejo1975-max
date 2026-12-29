@@ -13,6 +13,8 @@ Tablero de 7 páginas para una cadena de 3 cafeterías, con datos simulados. Res
 - ¿Valió la pena la campaña de temporada?
 - ¿Qué tan probable es alcanzar la meta de 2027 según el crecimiento esperado?
 
+**[Abrir el tablero en el navegador](https://nargyzcornejo1975-max.github.io/BI-cafeteria/)**
+
 ### [Plataforma de gestión de proyectos y activos](https://github.com/nargyzcornejo1975-max/plataforma-gestion-proyectos)
 
 Aplicación web para planear proyectos de campo: qué equipos intervenir, quién va, cuándo, con qué material, cuánto cuesta y qué riesgos hay. El piloto, con datos ficticios, moderniza 1,250 equipos en 5 países, y la misma plataforma sirve para otros sectores sin cambiar código.
@@ -20,6 +22,7 @@ Aplicación web para planear proyectos de campo: qué equipos intervenir, quién
 - Avance, presupuesto y riesgos por país, con reportes exportables.
 - Agenda de visitas con mapa y vista para el teléfono.
 - Cada organización ve solo sus datos, con permisos por rol.
+- **[Probar la demostración](https://nargyzcornejo1975-max.github.io/plataforma-gestion-proyectos/)**.
 
 ### [Antela: plataforma de inteligencia de negocios](https://github.com/nargyzcornejo1975-max/plataforma-inteligencia-negocios)
 
@@ -28,6 +31,7 @@ Aplicación web que pronostica ventas y demanda para empresas con varias sucursa
 - Pronóstico de 1 a 90 días y probabilidad de alcanzar la meta por sucursal.
 - Productos por agotarse y compra sugerida.
 - Reportes en PDF y Excel, con alertas de lo que requiere atención.
+- **[Probar la demostración](https://nargyzcornejo1975-max.github.io/plataforma-inteligencia-negocios/)**.
 
 ### [IIOS: optimización inteligente de inventarios](https://github.com/nargyzcornejo1975-max/sistema-optimizacion-inventarios)
 
